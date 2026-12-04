@@ -439,6 +439,13 @@ a {
   letter-spacing: -0.04em;
 }
 
+.legal-main :is(h1, h2, h3)::before {
+  content: "｜";
+  color: var(--accent);
+  margin-right: 0.28em;
+  font-weight: 500;
+}
+
 .legal-intro {
   color: var(--muted);
   font-size: 1.05rem;
@@ -507,12 +514,16 @@ body { font-family: var(--font-editorial); font-weight: var(--weight-body); }
 .btn svg { width: 15px; height: 15px; }
 .btn-secondary { background: color-mix(in srgb, var(--paper) 80%, transparent); }
 .btn-secondary:hover { background: var(--surface); }
-.app-chip { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: 18px; margin: 0; padding: 18px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: color-mix(in srgb, var(--paper) 80%, transparent); backdrop-filter: none; text-align: left; }
-.app-chip:hover { background: color-mix(in srgb, var(--paper) 80%, transparent); border-color: var(--muted); }
+.app-card { display: grid; align-self: end; grid-template-rows: auto auto; padding-inline: 24px; border-block: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 80%, transparent); }
+.app-chip { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; margin: 0; padding: 20px 0; border: 0; border-radius: 0; background: transparent; backdrop-filter: none; text-align: left; }
+.app-chip:hover { background: transparent; }
 .app-chip .tag { border: 0; border-radius: 0; padding: 3px 0; font-family: var(--font-editorial); font-size: 0.62rem; font-weight: var(--weight-label); letter-spacing: var(--tracking-label); }
 .app-info { display: grid; gap: 7px; }
 .app-chip .name { font-size: 0.82rem; font-weight: var(--weight-label); letter-spacing: 0.03em; }
 .app-chip .blurb { display: block; white-space: normal; font-size: 0.74rem; line-height: 1.6; }
+.app-links { display: flex; justify-content: flex-end; gap: 22px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 0.64rem; font-weight: var(--weight-label); letter-spacing: var(--tracking-label); }
+.app-links a { color: var(--copy-secondary); transition: color 0.18s var(--ease-ui); }
+.app-links a:hover { color: var(--accent); }
 .footer { margin: 0 var(--space-page); padding: 24px 0; border-top: 1px solid var(--line); font-size: 0.68rem; font-weight: var(--weight-ui); letter-spacing: 0.04em; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (max-width: 700px) {
@@ -525,7 +536,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .wordmark { font-size: clamp(2.75rem, 9.5vw, 4.5rem); line-height: 1.08; }
   .hero-details { grid-template-columns: minmax(0, 1fr); gap: 52px; margin-top: 38px; }
   .cta-row .btn { flex: 0 1 auto; }
-  .app-chip { max-width: 420px; }
+  .app-card { width: 100%; max-width: 420px; }
+  .app-chip { max-width: none; }
   .footer { gap: 16px; }
 }
 @media (max-width: 370px) {
