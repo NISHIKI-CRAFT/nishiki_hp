@@ -25,6 +25,6 @@ Import the `nishiki_hp` repo into Vercel and set **Root Directory → `web`**.
 Framework preset: Next.js (auto-detected). No other config needed.
 
 Service support and privacy pages live in the App Router at `/apps/list/...`
-and `/apps/calendar/...`. The old `/privacy-policy` URL redirects to the
+and `/apps/timeflow/...`. The old `/privacy-policy` URL redirects to the
 NISHIKI LIST policy for compatibility. The legacy static pages under `docs/`
 remain available on GitHub Pages.

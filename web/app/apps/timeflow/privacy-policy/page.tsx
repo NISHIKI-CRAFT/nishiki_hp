@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | NISHIKI Calendar",
+  title: "Privacy Policy | NISHIKI TIMEFLOW",
   description:
-    "How NISHIKI Calendar accesses and handles calendar events on your iPhone.",
+    "How NISHIKI TIMEFLOW accesses and handles calendar events on your iPhone.",
 };
 
-export default function CalendarPrivacyPolicy() {
+export default function TimeflowPrivacyPolicy() {
   return (
     <div className="legal">
       <header className="legal-top">
@@ -16,10 +16,10 @@ export default function CalendarPrivacyPolicy() {
         </div>
       </header>
       <main className="legal-main legal-wrap">
-        <div className="legal-eyebrow">NISHIKI CALENDAR · PRIVACY</div>
+        <div className="legal-eyebrow">NISHIKI TIMEFLOW · PRIVACY</div>
         <h1>Privacy Policy</h1>
         <p className="legal-intro">
-          This policy explains how NISHIKI Calendar accesses and handles
+          This policy explains how NISHIKI TIMEFLOW accesses and handles
           calendar information on your iPhone.
         </p>
 
@@ -27,7 +27,7 @@ export default function CalendarPrivacyPolicy() {
           <section>
             <h2>1. Calendar information accessed by the app</h2>
             <p>
-              NISHIKI Calendar requests full calendar access to read and write
+              NISHIKI TIMEFLOW requests full calendar access to read and write
               events in calendars available on your iPhone using Apple EventKit.
               The app handles event titles, notes, dates and times, all-day
               status, and repeat settings to display and edit events. It also
@@ -57,13 +57,13 @@ export default function CalendarPrivacyPolicy() {
               These settings are separate from event details.
             </p>
             <p>
-              Deleting NISHIKI Calendar removes its local settings from the
+              Deleting NISHIKI TIMEFLOW removes its local settings from the
               device. Copies included in device backups may be handled according
               to your backup settings and the relevant service&rsquo;s policies.
             </p>
             <p>
               Event details are read and written through EventKit to the
-              calendars on your iPhone. NISHIKI Calendar does not operate a
+              calendars on your iPhone. NISHIKI TIMEFLOW does not operate a
               separate event database or server. Events remain in the calendar
               where they are saved and can be edited or deleted in NISHIKI
               Calendar or another calendar app with access to that calendar.
@@ -75,13 +75,13 @@ export default function CalendarPrivacyPolicy() {
               If your iPhone calendar is connected to a service such as iCloud
               or Google, that service may sync calendar information according
               to your account settings and the service provider&rsquo;s
-              policies. NISHIKI Calendar does not control that syncing.
+              policies. NISHIKI TIMEFLOW does not control that syncing.
             </p>
           </section>
           <section>
             <h2>5. Third-party services, analytics, and crash reporting</h2>
             <p>
-              NISHIKI Calendar does not integrate third-party analytics or
+              NISHIKI TIMEFLOW does not integrate third-party analytics or
               crash-reporting SDKs. The app does not send event details to a
               NISHIKI CRAFT server. If you use calendar accounts such as iCloud
               or Google, those providers handle syncing under their own
@@ -92,7 +92,7 @@ export default function CalendarPrivacyPolicy() {
             <h2>6. Withdrawing access and managing your data</h2>
             <p>
               You can revoke calendar access at any time in iPhone Settings.
-              You can edit or delete events in NISHIKI Calendar or in another
+              You can edit or delete events in NISHIKI TIMEFLOW or in another
               app that has access to the calendar where they are saved.
             </p>
             <p>
@@ -120,7 +120,7 @@ export default function CalendarPrivacyPolicy() {
         </article>
 
         <p className="legal-updated">Effective date: December 4, 2026</p>
-        <p><Link href="/apps/calendar/support">NISHIKI Calendar Support</Link></p>
+        <p><Link href="/apps/timeflow/support">NISHIKI TIMEFLOW Support</Link></p>
       </main>
       <footer className="legal-footer">
         <div className="legal-wrap">© 2026 NISHIKI CRAFT</div>
