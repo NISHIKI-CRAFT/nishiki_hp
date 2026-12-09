@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Support | NISHIKI Calendar",
+  title: "Support | NISHIKI TIMEFLOW",
   description:
-    "Help for NISHIKI Calendar: calendar access, timeline views, events, and calendar settings.",
+    "Help for NISHIKI TIMEFLOW: calendar access, timeline views, events, and calendar settings.",
 };
 
-export default function CalendarSupport() {
+export default function TimeflowSupport() {
   return (
     <div className="legal">
       <header className="legal-top">
@@ -17,10 +17,10 @@ export default function CalendarSupport() {
       </header>
 
       <main className="legal-main legal-wrap">
-        <div className="legal-eyebrow">NISHIKI CALENDAR · SUPPORT</div>
-        <h1>NISHIKI Calendar Support</h1>
+        <div className="legal-eyebrow">NISHIKI TIMEFLOW · SUPPORT</div>
+        <h1>NISHIKI TIMEFLOW Support</h1>
         <p className="legal-intro">
-          NISHIKI Calendar lets you view and manage events saved in your iPhone
+          NISHIKI TIMEFLOW lets you view and manage events saved in your iPhone
           calendars using day, week, and month timelines. Events are saved to a
           calendar available on your iPhone.
         </p>
@@ -29,7 +29,7 @@ export default function CalendarSupport() {
           <section>
             <h2>Getting started</h2>
             <p>
-              NISHIKI Calendar asks for calendar access when you save an event
+              NISHIKI TIMEFLOW asks for calendar access when you save an event
               or open calendar settings. This permission is needed to display
               and save events. Choose <strong>Allow</strong> to use the
               calendars available on your iPhone.
@@ -38,13 +38,13 @@ export default function CalendarSupport() {
               The app can still launch if you do not allow access, but events
               will not be displayed or saved. To enable access later, tap the
               <strong> Open Settings</strong> button shown in the app, then turn
-              on calendar access for NISHIKI Calendar in iPhone Settings.
+              on calendar access for NISHIKI TIMEFLOW in iPhone Settings.
             </p>
           </section>
 
           <section>
             <h2>Switching views and moving through dates</h2>
-            <p>NISHIKI Calendar has three views:</p>
+            <p>NISHIKI TIMEFLOW has three views:</p>
             <ul>
               <li><strong>Day:</strong> review events for one day.</li>
               <li><strong>Week:</strong> review events for a week. The first day of the week follows your iPhone calendar settings.</li>
@@ -143,20 +143,20 @@ export default function CalendarSupport() {
             </p>
             <p>
               Calendar colors are settings used by other calendar apps.
-              NISHIKI Calendar&rsquo;s timeline is monochrome.
+              NISHIKI TIMEFLOW&rsquo;s timeline is monochrome.
             </p>
           </section>
 
           <section>
             <h2>If events are not showing</h2>
             <ol>
-              <li>Check that calendar access for NISHIKI Calendar is enabled in iPhone Settings.</li>
+              <li>Check that calendar access for NISHIKI TIMEFLOW is enabled in iPhone Settings.</li>
               <li>Check that the calendar you want to see is enabled in the app&rsquo;s filter settings.</li>
               <li>Check that the event appears in the iPhone Calendar app.</li>
               <li>If you use an account such as iCloud or Google, check that sync is enabled for that account.</li>
             </ol>
             <p>
-              NISHIKI Calendar reads events through the iPhone calendar system.
+              NISHIKI TIMEFLOW reads events through the iPhone calendar system.
               Account sync follows the settings of your iPhone and the calendar
               service you use.
             </p>
@@ -172,7 +172,7 @@ export default function CalendarSupport() {
             <p>
               If you sync calendars through an account such as iCloud or Google,
               that sync follows the account&rsquo;s settings. See the
-              <Link href="/apps/calendar/privacy-policy"> NISHIKI Calendar Privacy Policy</Link>
+              <Link href="/apps/timeflow/privacy-policy"> NISHIKI TIMEFLOW Privacy Policy</Link>
               for information about personal information and data handling.
             </p>
           </section>
@@ -196,7 +196,7 @@ export default function CalendarSupport() {
             <h2>Contact support</h2>
             <p>
               For questions or bug reports, email{" "}
-              <a href="mailto:hello@nishikicraft.com?subject=NISHIKI%20Calendar%20%E2%80%94%20Support">
+              <a href="mailto:hello@nishikicraft.com?subject=NISHIKI%20TIMEFLOW%20%E2%80%94%20Support">
                 hello@nishikicraft.com
               </a>.
             </p>
@@ -207,7 +207,7 @@ export default function CalendarSupport() {
             </p>
           </section>
         </article>
-        <p><Link href="/apps/calendar/privacy-policy">NISHIKI Calendar Privacy Policy</Link></p>
+        <p><Link href="/apps/timeflow/privacy-policy">NISHIKI TIMEFLOW Privacy Policy</Link></p>
       </main>
 
       <footer className="legal-footer">
