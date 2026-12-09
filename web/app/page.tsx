@@ -41,11 +41,17 @@ export default function Home() {
                 <a className="btn btn-secondary" href={site.discordUrl} target="_blank" rel="noreferrer">Join Discord <span aria-hidden="true">↗</span></a>
               </div>
             </div>
-            <a className="app-chip" href={site.firstApp.url} target="_blank" rel="noreferrer">
-              <span className="tag">APP 01</span>
-              <span className="app-info"><span className="name">{site.firstApp.name}</span><span className="blurb">{site.firstApp.blurb}</span></span>
-              <span className="arrow" aria-hidden="true">↗</span>
-            </a>
+            <div className="app-card">
+              <a className="app-chip" href={site.firstApp.url} target="_blank" rel="noreferrer">
+                <span className="tag">APP 01</span>
+                <span className="app-info"><span className="name">{site.firstApp.name}</span><span className="blurb">{site.firstApp.blurb}</span></span>
+                <span className="arrow" aria-hidden="true">↗</span>
+              </a>
+              <nav className="app-links" aria-label="NISHIKI LIST links">
+                <Link href="/apps/list/support">SUPPORT</Link>
+                <Link href="/apps/list/privacy-policy">POLICY</Link>
+              </nav>
+            </div>
           </div>
         </div>
       </main>
@@ -53,7 +59,6 @@ export default function Home() {
       <footer className="footer">
         <span>© {new Date().getFullYear()} NISHIKI CRAFT</span>
         <span className="links">
-          <Link href="/privacy-policy">Privacy</Link>
           <a href={site.xUrl} target="_blank" rel="noreferrer">
             X
           </a>
